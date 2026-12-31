@@ -1,0 +1,140 @@
+{
+  "run-infinix-cam.sh": {
+    "mtime": 1798700923.5334053,
+    "seen": 1798707044.1122646,
+    "ast_hash": "bba0a429689a24d8dd5eafbb0d7b83ed",
+    "semantic_hash": ""
+  },
+  "src/core/GestureEngine.cpp": {
+    "mtime": 1798706524.5344892,
+    "seen": 1798707044.1122694,
+    "ast_hash": "6676741b32c735fcc2b506b24f441bea",
+    "semantic_hash": ""
+  },
+  "src/core/GestureEngine.hpp": {
+    "mtime": 1798706524.5014892,
+    "seen": 1798707044.1122718,
+    "ast_hash": "02742e623c5aaa8796bb0e28be48ae49",
+    "semantic_hash": ""
+  },
+  "src/core/KarplusStrongSynth.cpp": {
+    "mtime": 1798702394.9508398,
+    "seen": 1798707044.1122737,
+    "ast_hash": "c79864cd1071ddeccf9514cfd5779d75",
+    "semantic_hash": ""
+  },
+  "src/core/KarplusStrongSynth.hpp": {
+    "mtime": 1798702394.9398396,
+    "seen": 1798707044.1122746,
+    "ast_hash": "b72280bffb2308c8944ce905f55fff2d",
+    "semantic_hash": ""
+  },
+  "src/core/MusicTheory.hpp": {
+    "mtime": 1798700276.4184299,
+    "seen": 1798707044.1122756,
+    "ast_hash": "cc1c7cd2ae27631c6256b886f3b8f822",
+    "semantic_hash": ""
+  },
+  "src/core/SongGuide.cpp": {
+    "mtime": 1798702210.7998862,
+    "seen": 1798707044.112277,
+    "ast_hash": "f166000666ae26049bc4324bcfd01035",
+    "semantic_hash": ""
+  },
+  "src/core/SongGuide.hpp": {
+    "mtime": 1798702210.791886,
+    "seen": 1798707044.1122782,
+    "ast_hash": "f6ab2103d5acf722b7b2ce0c97ab7d18",
+    "semantic_hash": ""
+  },
+  "src/core/StringPhysics.cpp": {
+    "mtime": 1798706291.9528,
+    "seen": 1798707044.1122794,
+    "ast_hash": "3d0e69569dbc170430bcfa0512bfc243",
+    "semantic_hash": ""
+  },
+  "src/core/StringPhysics.hpp": {
+    "mtime": 1798706200.103397,
+    "seen": 1798707044.1122804,
+    "ast_hash": "70b6e38aeda8e45dd98354869b34035b",
+    "semantic_hash": ""
+  },
+  "src/core/Types.hpp": {
+    "mtime": 1798702945.6931953,
+    "seen": 1798707044.1122816,
+    "ast_hash": "4ec09ffa8e9d6d423b3d2d9f87a87f90",
+    "semantic_hash": ""
+  },
+  "src/data/HandTracker.cpp": {
+    "mtime": 1798702782.4944398,
+    "seen": 1798707044.1122825,
+    "ast_hash": "ad9a531db40ace013544647f503dbbca",
+    "semantic_hash": ""
+  },
+  "src/data/HandTracker.hpp": {
+    "mtime": 1798702689.261563,
+    "seen": 1798707044.112284,
+    "ast_hash": "6db3d54ea0f917deb1b0955ff38d066f",
+    "semantic_hash": ""
+  },
+  "src/main.cpp": {
+    "mtime": 1798706524.5614889,
+    "seen": 1798707044.112285,
+    "ast_hash": "064541a5e6cf34bd5c6ac697c87316c1",
+    "semantic_hash": ""
+  },
+  "src/persistence/LandmarkCsv.cpp": {
+    "mtime": 1798704510.9011154,
+    "seen": 1798707044.112286,
+    "ast_hash": "8a11909127a6d49351ceddefc51ac98e",
+    "semantic_hash": ""
+  },
+  "src/persistence/LandmarkCsv.hpp": {
+    "mtime": 1798704510.8881154,
+    "seen": 1798707044.1122873,
+    "ast_hash": "824f21db9db5dc03c8199f95b6f12aeb",
+    "semantic_hash": ""
+  },
+  "src/persistence/PresetStore.cpp": {
+    "mtime": 1798700344.0891032,
+    "seen": 1798707044.1122882,
+    "ast_hash": "b5fbec0ef789353506c922862fe0097b",
+    "semantic_hash": ""
+  },
+  "src/persistence/PresetStore.hpp": {
+    "mtime": 1798700344.0871031,
+    "seen": 1798707044.1122892,
+    "ast_hash": "3516997fdc1de0a953a58f10b681f7b6",
+    "semantic_hash": ""
+  },
+  "src/ui/Renderer.cpp": {
+    "mtime": 1798706524.5824888,
+    "seen": 1798707044.1122901,
+    "ast_hash": "37f8f032a0c4efe6a2a3dbb8e9d516c6",
+    "semantic_hash": ""
+  },
+  "src/ui/Renderer.hpp": {
+    "mtime": 1798702414.316828,
+    "seen": 1798707044.1122913,
+    "ast_hash": "b77b8d7957bec662d04ef9fcb3ce6ad3",
+    "semantic_hash": ""
+  },
+  "tests/test_gestures.cpp": {
+    "mtime": 1798706524.6074886,
+    "seen": 1798707044.1122923,
+    "ast_hash": "378305e035dc467509fc77c6f1890233",
+    "semantic_hash": ""
+  },
+  "CMakeLists.txt": {
+    "mtime": 1798704556.8130903,
+    "seen": 1798707044.1122935,
+    "ast_hash": "da46258ae9e6fb840db70ccad46ebf41",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798706982.6474278,
+    "seen": 1798707044.1122944,
+    "ast_hash": "701ae4f02644933ce3d8e5dd0b1ac30c",
+    "semantic_hash": ""
+  }
+}

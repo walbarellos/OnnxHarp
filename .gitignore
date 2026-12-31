@@ -1,0 +1,7 @@
+build/
+recordings/
+preset.harp
+graphify-out/cache/
+*.o
+*.tmp
+.DS_Store
